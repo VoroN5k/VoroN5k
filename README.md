@@ -1,4 +1,4 @@
-# Artem — VoroN5k
+# Artem - VoroN5k
 
 I’m interested in cryptography, reverse engineering, networking, and low-level systems, especially Windows internals.
 
