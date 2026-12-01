@@ -23,7 +23,7 @@ An open-source, fully E2E-encrypted messenger I built from scratch. Not a proof-
 
 All crypto implemented in Rust (`x25519-dalek`, `ed25519-dalek`, `aes-gcm`, `argon2`) with `ZeroizeOnDrop` on every secret type.
 
-→ [github.com/VoroN5k/messenger-web-app](https://github.com/VoroN5k/vesper)
+→ [github.com/VoroN5k/vesper](https://github.com/VoroN5k/vesper)
 
 ---
 
