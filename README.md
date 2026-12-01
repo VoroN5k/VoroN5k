@@ -4,9 +4,9 @@ I’m interested in cryptography, reverse engineering, networking, and low-level
 
 ## Projects
 
-- [rtriage](https://github.com/VoroN5k/rtriage) — Static triage for PE and ELF binaries that explains why a file looks suspicious.
-- [OptimaX](https://github.com/VoroN5k/OptimaX) — A Windows utility that diagnoses gaming performance bottlenecks and measures the impact of system changes.
-- [Vesper](https://github.com/VoroN5k/vesper) — An end-to-end encrypted messenger for direct and group chats.
+- [rtriage](https://github.com/VoroN5k/rtriage) - Static triage for PE and ELF binaries that explains why a file looks suspicious.
+- [OptimaX](https://github.com/VoroN5k/OptimaX) - A Windows utility that diagnoses gaming performance bottlenecks and measures the impact of system changes.
+- [Vesper](https://github.com/VoroN5k/vesper) - An end-to-end encrypted messenger for direct and group chats.
 
 ## In development
 
